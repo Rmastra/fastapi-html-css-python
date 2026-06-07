@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<!--
+    =====================================================
+    FORMULARIO DE REGISTRO
+    =====================================================
+
+    Esta página contiene un formulario HTML para
+    recopilar información del usuario.
+
+    Se encuentra integrada con FastAPI mediante
+    plantillas Jinja2.
+
+    Ruta asociada:
+
+        http://localhost:5000/formulario
+-->
+<html lang="es">
+
+<head>
+
+    <!--
+        Codificación UTF-8.
+
+        Permite mostrar correctamente caracteres
+        especiales del idioma español.
+    -->
+    <meta charset="UTF-8">
+
+    <!--
+        Configuración para dispositivos móviles.
+
+        width=device-width
+            Ajusta el ancho de la página al dispositivo.
+
+        initial-scale=1.0
+            Nivel de zoom inicial.
+    -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <!--
+        Icono que aparecerá en la pestaña
+        del navegador.
+    -->
+    <link
+        rel="shortcut icon"
+        href="/static/imagenes/mastras.png"
+        type="image/png"
+    >
+
+    <!--
+        Archivo CSS principal.
+
+        Contiene todos los estilos de la página.
+    -->
+    <link
+        rel="stylesheet"
+        href="/static/css/estilos.css"
+    >
+
+    <!--
+        Título mostrado en la pestaña
+        del navegador.
+    -->
+    <title>Mi Formulario Mastra</title>
+
+</head>
+
+<body>
+
+    <!--
+        Inserta automáticamente el contenido de:
+
+            templates/cabecera.html
+
+        utilizando Jinja2.
+    -->
+    {% include "cabecera.html" %}
+
+    <!--
+        Contenedor principal utilizado para
+        centrar el formulario en la página.
+    -->
+    <div class="contenedor-formulario">
+
+        <!--
+            Inicio del formulario.
+
+            action="#"
+                No envía los datos a ninguna ruta.
+
+            method="get"
+                Los datos viajarán mediante GET
+                y aparecerán en la URL.
+        -->
+        <form action="/registrar" method="post">
+
+            <!--
+                Agrupa visualmente los controles
+                relacionados del formulario.
+            -->
+            <fieldset>
+
+                <!--
+                    Título visible del formulario.
+                -->
+                <legend>Registro</legend>
+
+                <!-- ================================================= -->
+                <!-- CAMPO NOMBRE                                      -->
+                <!-- ================================================= -->
+
+                <label for="nombre">
+                    Nombre
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ingrese su nombre"
+                    required
+                >
+
+                <!-- ================================================= -->
+                <!-- CAMPO APELLIDO                                    -->
+                <!-- ================================================= -->
+
+                <label for="apellido">
+                    Apellido
+                </label>
+
+                <input
+                    type="text"
+                    id="apellido"
+                    name="apellido"
+                    placeholder="Ingrese su apellido"
+                    required
+                >
+
+                <!-- ================================================= -->
+                <!-- CAMPO CORREO ELECTRÓNICO                          -->
+                <!-- ================================================= -->
+
+                <label for="correo">
+                    Correo electrónico
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="correo@ejemplo.com"
+                    required
+                >
+
+                <!-- ================================================= -->
+                <!-- CAMPO EDAD                                        -->
+                <!-- ================================================= -->
+
+                <label for="edad">
+                    Edad
+                </label>
+
+                <input
+                    type="number"
+                    id="edad"
+                    name="edad"
+                    min="1"
+                    max="120"
+                >
+
+                <!-- ================================================= -->
+                <!-- LISTA DE PAÍSES                                   -->
+                <!-- ================================================= -->
+
+                <label for="pais">
+                    País
+                </label>
+
+                <select
+                    id="pais"
+                    name="pais"
+                >
+
+                    <!-- Opción por defecto -->
+                    <option value="">
+                        Seleccione un país
+                    </option>
+
+                    <!-- Opciones disponibles -->
+                    <option>Uruguay</option>
+                    <option>Argentina</option>
+                    <option>Brasil</option>
+                    <option>Chile</option>
+
+                </select>
+
+                <!-- ================================================= -->
+                <!-- ÁREA DE COMENTARIOS                               -->
+                <!-- ================================================= -->
+
+                <label for="comentarios">
+                    Comentarios
+                </label>
+
+                <textarea
+                    id="comentarios"
+                    name="comentarios"
+                    rows="4"
+                    placeholder="Escriba aquí sus comentarios"
+                ></textarea>
+
+                <!-- ================================================= -->
+                <!-- BOTÓN DE ENVÍO                                    -->
+                <!-- ================================================= -->
+
+                <button type="submit">
+                    Enviar
+                </button>
+
+            </fieldset>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<!--
+    =====================================================
+    PÁGINA DE CONTACTO
+    =====================================================
+
+    Esta página será renderizada por FastAPI mediante
+    una plantilla Jinja2.
+
+    Ruta asociada:
+
+        http://localhost:5000/otra
+
+    (Según tu código actual de FastAPI).
+-->
+<html lang="es">
+
+<head>
+
+    <!--
+        Codificación UTF-8.
+
+        Permite mostrar correctamente caracteres
+        especiales como:
+
+            á é í ó ú ñ
+    -->
+    <meta charset="UTF-8">
+
+    <!--
+        Configuración para dispositivos móviles.
+
+        width=device-width
+            Ajusta el ancho al dispositivo.
+
+        initial-scale=1.0
+            Nivel de zoom inicial.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+        NOTA:
+
+        La línea siguiente aparece en tu código:
+
+            <!reponse >
+
+        No es un comentario HTML válido.
+
+        Si deseas escribir comentarios utiliza:-->
+
+          
+    
+    <link
+        rel="shortcut icon"
+        href="static\imagenes\mastras.png"
+        sizes="512x512"
+    >
+<link
+    rel="stylesheet"
+    href="/static/css/estilos.css"
+>
+    <!--
+        Título mostrado en la pestaña del navegador.
+    -->
+    <title>Contacto</title>
+
+</head>
+
+<body>
+
+    <!--
+        Inserta automáticamente el contenido de:
+
+            templates/cabecera.html
+
+        mediante Jinja2.
+    -->
+    {% include "cabecera.html" %}
+
+    <!--
+        Título principal de la página.
+    -->
+    <h2>Contacto</h2>
+
+    <!--
+        Texto descriptivo de la página.
+    -->
+    <p>
+        Página de contacto.
+    </p>
+
+</body>
+
+</html>

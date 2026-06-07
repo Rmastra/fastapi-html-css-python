@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<!--
+    Indica al navegador que el documento utiliza HTML5.
+-->
+<html lang="es">
+
+<head>
+
+    <!--
+        Codificación de caracteres UTF-8.
+        Permite mostrar correctamente caracteres especiales:
+        á, é, í, ó, ú, ñ, etc.
+    -->
+    <meta charset="UTF-8">
+
+    <!--
+        Configuración para dispositivos móviles.
+
+        width=device-width
+            Ajusta el ancho al tamaño de la pantalla.
+
+        initial-scale=1.0
+            Nivel de zoom inicial.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+        Icono que aparecerá en la pestaña del navegador.
+    -->
+    <link
+        rel="shortcut icon"
+        href="static\imagenes\mastras.png"
+        sizes="512x512"
+    >
+<link
+    rel="stylesheet"
+    href="/static/css/estilos.css"
+>
+    <!--
+        Título que aparecerá en la pestaña del navegador.
+    -->
+    <title>Formulario de Registro</title>
+
+    <!--
+        NOTA:
+
+        En tu código original había dos etiquetas <title>:
+
+            <title>Formulario de Registro</title>
+            <title>Inicio</title>
+
+        HTML debería tener un único título por página.
+
+        Como la página parece ser la página de inicio,
+        podrías dejar solamente:
+
+            <title>Inicio</title>
+
+        o
+
+            <title>Formulario de Registro</title>
+
+        según corresponda.
+
+        No modifico la lógica, solamente dejo la observación.
+    -->
+
+</head>
+
+<body>
+
+    <!--
+        Inserta el contenido del archivo:
+
+            templates/cabecera.html
+
+        utilizando Jinja2.
+
+        Cuando FastAPI renderiza esta página,
+        reemplaza esta línea por el contenido
+        completo de cabecera.html.
+    -->
+    {% include "cabecera.html" %}
+
+    <!--
+        Contenido principal de la página.
+
+        La etiqueta <main> representa
+        el contenido principal del documento.
+    -->
+    <main>
+
+        <!-- Título principal de la sección -->
+        <h2>Página de inicio</h2>
+
+        <!-- Texto descriptivo -->
+        <p>
+            Esta es mi primera página HTML servida con FastAPI.
+        </p>
+
+    </main>
+
+</body>
+
+</html>

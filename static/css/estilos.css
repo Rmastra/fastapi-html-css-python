@@ -1,0 +1,292 @@
+/* ========================= */
+/* CABECERA */
+/* ========================= */
+
+.encabezado{
+
+    background-color:#2957d6;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    padding:15px;
+
+    border-bottom:2px solid #ddd;
+}
+
+.logo-titulo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+/* ========================= */
+/* CONFIGURACION GENERAL */
+/* ========================= */
+
+*{
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin:0;
+    background-color:#036661;
+}
+
+/* ========================= */
+/* CONTENEDOR FORMULARIO */
+/* ========================= */
+
+.contenedor-formulario{
+
+    min-height:calc(100vh - 100px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+/* ========================= */
+/* FORMULARIO */
+/* ========================= */
+
+form{
+
+    background-color:rgb(61,85,6);
+
+    width:400px;
+
+    padding:25px;
+
+    border:1px solid red;
+
+    border-radius:10px;
+
+    box-shadow:0 0 55px rgba(0,0,0,1);
+}
+
+fieldset{
+    border:none;
+    padding:0;
+}
+
+legend{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:5px;
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:15px;
+
+    border:1px solid #cccccc;
+
+    border-radius:5px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:5px;
+
+    background-color:#0d6efd;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#0b5ed7;
+}
+
+
+/* ===================================================== */
+/* MENÚ DE NAVEGACIÓN                                    */
+/* ===================================================== */
+
+.menu{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+}
+
+.menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+.menu a:hover{
+
+    background-color:rgba(255,255,255,0.2);
+}
+
+
+
+/* ===================================================== */
+/* LISTADO DE REGISTROS                                  */
+/* ===================================================== */
+
+.contenedor-listado{
+
+    padding:30px;
+
+    max-width:1400px;
+
+    margin:auto;
+}
+
+.contenedor-listado h2{
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:25px;
+}
+
+/* Tabla principal */
+
+.tabla-registros{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background-color:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Cabecera */
+
+.tabla-registros thead{
+
+    background-color:#2957d6;
+
+    color:white;
+}
+
+.tabla-registros th{
+
+    padding:15px;
+
+    text-align:left;
+}
+
+/* Celdas */
+
+.tabla-registros td{
+
+    padding:12px;
+
+    border-bottom:1px solid #dddddd;
+}
+
+/* Filas alternadas */
+
+.tabla-registros tbody tr:nth-child(even){
+
+    background-color:#f4f6ff;
+}
+
+/* Efecto al pasar el mouse */
+
+.tabla-registros tbody tr:hover{
+
+    background-color:#dfe7ff;
+
+    transition:0.2s;
+}
+
+
+/* ===================================================== */
+/* DISEÑO RESPONSIVE PARA CELULARES */
+/* ===================================================== */
+
+@media (max-width: 768px){
+
+    .encabezado{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .logo-titulo{
+
+        flex-direction:column;
+    }
+
+    .titulo h1{
+
+        font-size:40px;
+    }
+
+    .menu{
+
+        justify-content:center;
+
+        margin-top:15px;
+    }
+
+}
+
+
+
+/* Permite desplazar la tabla horizontalmente en celulares */
+
+.contenedor-tabla{
+
+    overflow-x:auto;
+}

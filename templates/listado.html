@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <link
+        rel="shortcut icon"
+        href="/static/imagenes/mastras.png"
+        type="image/png"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/css/estilos.css"
+    >
+
+    <title>Listado de Registros</title>
+
+</head>
+
+<body>
+
+    {% include "cabecera.html" %}
+
+   <main class="contenedor-listado">
+
+    <h2>Listado de Registros</h2>
+
+    <div class="contenedor-tabla">
+
+        <table class="tabla-registros">
+
+            <thead>
+
+                <tr>
+
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Correo</th>
+                    <th>Edad</th>
+                    <th>País</th>
+                    <th>Comentarios</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                {% for registro in registros %}
+
+                <tr>
+
+                    <td>{{ registro.nombre }}</td>
+                    <td>{{ registro.apellido }}</td>
+                    <td>{{ registro.correo }}</td>
+                    <td>{{ registro.edad }}</td>
+                    <td>{{ registro.pais }}</td>
+                    <td>{{ registro.comentarios }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+</body>
+
+</html>
